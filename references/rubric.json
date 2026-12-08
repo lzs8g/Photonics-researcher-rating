@@ -1,0 +1,90 @@
+{
+  "version": "3.2-public-draft",
+  "date": "2026-12-07",
+  "core_weights": {
+    "ORI": 0.2,
+    "PHY": 0.1,
+    "PLT": 0.1,
+    "IMP": 0.2,
+    "CON": 0.1
+  },
+  "position_weights": {
+    "EXP": {
+      "TEC": 0.1,
+      "DES": 0.07,
+      "MEA": 0.13
+    },
+    "ENG": {
+      "TEC": 0.12,
+      "DES": 0.12,
+      "MEA": 0.06
+    },
+    "THY": {
+      "MAT": 0.18,
+      "VAL": 0.12
+    },
+    "COM": {
+      "DES": 0.08,
+      "MAT": 0.05,
+      "CMP": 0.12,
+      "VAL": 0.05
+    }
+  },
+  "attributes": {
+    "ORI": "Original research questions, concepts and solutions; attribute personal contribution.",
+    "PHY": "Depth of physical/scientific insight and mechanism identification.",
+    "PLT": "Creation of transferable methods, frameworks or platforms; adoption matters.",
+    "IMP": "Demonstrated scientific or technological influence, not prospective hype or citation counts alone.",
+    "CON": "Repeated demonstrated independent creative contributions, not years, output volume or PI status.",
+    "TEC": "Field-appropriate technical realization; e.g. fabrication, atomic control, material growth.",
+    "DES": "Experimental/system architecture or computational model design.",
+    "MEA": "Measurement, control of errors, experimental validation.",
+    "MAT": "Mathematical formulation and theoretical construction.",
+    "CMP": "Algorithmic and numerical methodology.",
+    "VAL": "Rigorous theoretical or computational validation, consistency and predictions."
+  },
+  "top_compression": {
+    "threshold": 110,
+    "slope": 0.5,
+    "status": "provisional; applies to OVR only"
+  },
+  "no_hard_cap": true,
+  "missing_policy": "Do not score missing required attributes as zero or silently reweight. Report provisional range or unscored; distinguish irrelevant (zero fixed position weight) from unknown.",
+  "bands": {
+    "30": "entry",
+    "40": "basic research training",
+    "50": "independently completes defined tasks",
+    "60": "independent complex work",
+    "65": "complex project contributor / leader",
+    "70": "demonstrated project leadership and original contribution",
+    "75": "substantial original results",
+    "80": "repeated independent innovation",
+    "85": "internationally strong original research program",
+    "90": "international direction-shaping contributions",
+    "95": "world-leading platform or field founder",
+    "100": "historically significant field or technology contribution",
+    "110": "cross-field historical impact",
+    "120": "foundational transformation of science",
+    "125": "exceptional scientific-historical giants"
+  },
+  "rci": {
+    "v4": "(0.8*SCI0+0.2*EDI0)/0.97",
+    "v5_trial": "(0.8*SCI0+0.2*RDI0)/0.97",
+    "benchmark": {
+      "SCI0": 100,
+      "EDI0": 85,
+      "RDI0": 85,
+      "RCI": 100,
+      "status": "arithmetic normalization reference, not an empirical calibration case"
+    },
+    "edi_weights": {
+      "fabrication_materials": 0.3,
+      "integration": 0.25,
+      "setup_control": 0.2,
+      "tolerance_optimization": 0.15,
+      "measurement_calibration": 0.1
+    },
+    "sci_subweights_status": "Original exact subweights not recovered; no invented canonical weights. Use reasoned holistic SCI0.",
+    "rdi_status": "trial generalization; judge essential barriers at time of research; no fixed component weights yet."
+  }
+}
